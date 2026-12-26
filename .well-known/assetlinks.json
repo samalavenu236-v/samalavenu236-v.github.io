@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.samalavenu236.iceslide",
+      "sha256_cert_fingerprints": [
+        "8A:B8:F7:02:D9:C4:61:1B:A2:3D:B4:15:82:A4:0F:17:5A:7E:65:45:7B:96:E6:6E:BE:E5:D7:1E:8C:21:BE:48"
+      ]
+    }
+  }
+]
